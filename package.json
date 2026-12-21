@@ -119,6 +119,7 @@
   "resolutions": {
     "**/fork-ts-checker-webpack-plugin": "^6.5.3",
     "@typescript-eslint/parser": "^6.7.5",
+    "lodash": "4.18.1",
     "react-is": "18.2.0"
   },
   "lint-staged": {
